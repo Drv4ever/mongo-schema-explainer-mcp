@@ -1,0 +1,22 @@
+{
+  "name": "mongo-schema-explainer-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "mcp:dev": "tsx src/index.ts",
+    "mcp:build": "tsc -p tsconfig.mcp.json",
+    "mcp:start": "node dist-mcp/src/index.js",
+    "mcp:inspector": "npx @modelcontextprotocol/inspector node dist-mcp/src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^16.6.1",
+    "mongodb": "^6.20.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.20.6",
+    "typescript": "^5"
+  }
+}
